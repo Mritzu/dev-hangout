@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #EFEFEF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #F5F5F5;
+  --color-charcoal: #131313;
+  --color-cobalt: #0A3BFF;
+  --color-pink: #FF70C6;
+  --color-tangerine: #FF5900;
+  --color-butter: #FDE38A;
+  --border-light: #DCDCDC;
+  --border-dark: #2A2A2A;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Extrafazant Mixed Typography Utility Classes */
+.font-display {
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+.font-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+/* Sharp Extrafazant Split Button Pattern */
+.ef-split-btn {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 2px;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 0px !important;
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: transform 0.15s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.ef-split-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ef-split-btn-primary .ef-label {
+  background-color: var(--color-cobalt);
+  color: #FFFFFF;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.ef-split-btn-primary .ef-icon {
+  background-color: var(--color-cobalt);
+  color: #FFFFFF;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ef-split-btn-dark .ef-label {
+  background-color: var(--color-charcoal);
+  color: #FFFFFF;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.ef-split-btn-dark .ef-icon {
+  background-color: var(--color-charcoal);
+  color: #FFFFFF;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ef-split-btn-pink .ef-label {
+  background-color: var(--color-pink);
+  color: var(--color-charcoal);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.ef-split-btn-pink .ef-icon {
+  background-color: var(--color-pink);
+  color: var(--color-charcoal);
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Flat sharp card */
+.ef-card {
+  background-color: #FFFFFF;
+  border-radius: 0px !important;
+  box-shadow: none !important;
+  border: 1px solid var(--border-light);
+}
+
+/* Sharp focus ring */
+input:focus, button:focus-visible, select:focus, textarea:focus {
+  outline: 2px solid var(--color-charcoal) !important;
+  outline-offset: 1px;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #EFEFEF;
+}
+::-webkit-scrollbar-thumb {
+  background: #131313;
+  border-radius: 0px;
+}
+
+/* Selection */
+::selection {
+  background: var(--color-cobalt);
+  color: #FFFFFF;
+}
