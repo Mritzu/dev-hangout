@@ -56,7 +56,7 @@ export const loginUser = async (email, password) => {
             id: user.id,
             email: user.email
         },
-        process.env.JWT_SECRET,
+        process.env.JWT_SECRET || "mritzu",
         {
             expiresIn: "7d"
         }

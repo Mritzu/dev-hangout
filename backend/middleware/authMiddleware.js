@@ -21,7 +21,7 @@ export const authenticate = (req, res, next) => {
         }
 
         // Verify JWT
-        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+        const decoded = jwt.verify(token, process.env.JWT_SECRET || "mritzu");
 
         // Store logged-in user info
         req.user = decoded;
